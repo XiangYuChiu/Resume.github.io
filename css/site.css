@@ -142,6 +142,20 @@ dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; margi
 dt { color: var(--soft); }
 dd { margin: 0; }
 
+/* PenguinMoney */
+.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 2vw, 28px); max-width: 960px; }
+.phones img { width: 100%; border: 1px solid var(--line); border-radius: clamp(10px, 2vw, 24px); }
+.feature { display: grid; grid-template-columns: 5fr 7fr; gap: 32px clamp(28px, 5vw, 72px); align-items: center; }
+.feature h3 { margin: 14px 0 10px; font-size: 28px; }
+.feature + .meta { margin-top: 16px; }
+.banner { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 100%; border-radius: 6px; margin-bottom: 36px; }
+.points > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+.pm-head { align-items: center; }
+.flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px; }
+.flow > div { position: relative; padding: 22px 24px; border-radius: 6px; background: var(--sky-pale); }
+.flow > div + div::before { content: "→"; position: absolute; left: -56px; width: 56px; top: 50%; translate: 0 -50%; text-align: center; color: var(--sky); font-size: 30px; font-weight: 700; line-height: 1; }
+.flow ul { padding: 0; margin-top: 8px; list-style: none; }
+
 footer { display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; padding: 32px var(--gutter); background: var(--ink); color: #fff; font-size: 16px; }
 footer a { color: #fff; }
 
@@ -156,6 +170,10 @@ footer a { color: #fff; }
   .rows > *, .team, .team article:is(:first-child, :last-child), .points, .split, .split.wide-side, .diagrams { grid-template-columns: minmax(0, 1fr); }
   .team article:is(:first-child, :last-child) img { margin-bottom: 18px; }
   .split > img { max-width: 420px; }
+  .pm-head > img { max-width: 100%; }
+  .feature, .flow { grid-template-columns: minmax(0, 1fr); }
+  .flow { gap: 48px; }
+  .flow > div + div::before { content: "↓"; left: 0; width: 100%; top: -24px; }
 }
 
 @media (max-width: 600px) {
@@ -164,6 +182,8 @@ footer a { color: #fff; }
   .top nav { width: 100%; justify-content: space-between; gap: 8px; }
   .top nav a { font-size: 15px; padding: 10px 0 8px; }
   .gallery { gap: 16px 12px; }
+  .phones { grid-template-columns: repeat(3, 62vw); gap: 14px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 8px; }
+  .phones figure { scroll-snap-align: start; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
