@@ -1,176 +1,101 @@
-<!DOCTYPE HTML>
-<!--
-	Hyperspace by HTML5 UP
-	html5up.net | @n33co
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-
+<!DOCTYPE html>
+<html lang="zh-Hant">
 <head>
-	<title>Side_Project</title>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<!--[if lte IE 8]><script src="assets/js/ie/html5shiv.js"></script><![endif]-->
-	<link rel="stylesheet" href="css/main.css" />
-	<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
-	<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>個人專案｜邱祥育</title>
+  <meta name="description" content="LINE 記帳機器人「企鵝Bar」、個人網站與 App「企鵝記帳去」。">
+  <meta property="og:title" content="個人專案｜邱祥育">
+  <meta property="og:description" content="LINE 記帳機器人「企鵝Bar」、個人網站與 App「企鵝記帳去」。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://xiangyuchiu.github.io/Resume.github.io/css/images/web/share.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-	<!-- Header -->
-	<header id="header">
-		<nav>
-			<ul>
-				<li><a href="index.html">Home</a></li>
-				<li><a href="Intro.html" >Intro</a></li>
-				<li><a href="Work_Experience.html">Work Experience </a></li>
-				<li><a href="Mater_Thesis.html">Mater Thesis & Project</a></li>
-				<li><a href="Side_Project.html"class="active">Side Project</a></li>
-			</ul>
-		</nav>
-	</header>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="top">
+    <a href="index.html">邱祥育</a>
+    <nav aria-label="主選單">
+      <a href="index.html">首頁</a>
+      <a href="Intro.html">關於我</a>
+      <a href="Work_Experience.html">工作經驗</a>
+      <a href="Mater_Thesis.html">碩士研究</a>
+      <a href="Side_Project.html" aria-current="page">個人專案</a>
+    </nav>
+  </header>
 
-	<!-- Wrapper -->
-	<div id="wrapper">
+  <main id="main">
+    <section class="band blue head"><h1>個人專案 <span class="en" lang="en">Side projects</span></h1></section>
 
-		<!-- Main -->
-		<section id="main" class="wrapper">
-			<div class="inner" style="display: flex; flex-direction: column;">
-				<div>
-					<section id="Side_Project">
-						<h1 class="major">Side Project</h1>
-						<ol>
-							<section id="Chatbot-Line">
-								<div style="display: flex;flex-direction: row;">
-									<h2><li>Chatbot - Line機器人"企鵝Bar"</li></h2>
-									<a class="icon" href="https://github.com/" style="margin-left: 10px; line-height:60px">
-										<img src="css/icon/github.png" alt="GitHub" width="30" >
-									</a>
-									<div style=" margin-left: 10px; line-height:60px">
-										<img src="css/icon/googlesheetpng.png" alt="GoogleSheet" height="30">
-										<img src="css/icon/line.png" alt="Line" height="30">
-									</div>
-									
-								</div>				
-									<div>
-										<div style="display: flex;flex-direction: row;">
-											<h3>狀態 : 階段完成</h3>
-										</div>
-										
-										<h4>語言 : Python</h4>
-										<h4>學習點 : LineBot架設、Google sheet API、Render託管</h4>
-										<div style="display: flex;flex-direction: row;">
-											<div style="width: 70%;">
-												<h5>開發目的:</h5>
-												<p>現代人無法脫離Line功能，既然無法脫離同時還有記帳需求，可以使用LineBot機器人使得使用者可以用傳訊息方式進行記帳，若需要觀看整體記帳內容也可以進入GoogleSheets進行觀看，同時GoogleSheets為資料儲存在個人之Google帳號，能夠有效的保障資料的儲存。</p>
-												<h5>開發架構:</h5>
-												<ul>
-													<li>開發環境 : Visual Studio Code</li>
-													<li>開發語言 : Python</li>
-													<li>原碼位置 : GitHub</li>
-													<li>資料庫 : Google sheet</li>
-													<li>網址轉址 : Render</li>
-													<li>訊息API : Line</li>
-												  </ul>
-												
-											</div>
-											<img style="width: 30%;" src="css/images/企鵝Bar.png">
-										</div>
-									</div>
-							</section>
-							<section id="Html_Resume">
-								<div style="display: flex;flex-direction: row;">
-									<h2><li>Html - SiangYu Resume</li></h2>
-										<a class="icon" href="https://github.com/XiangYuChiu/Resume.github.io.git" style="margin-left: 10px; line-height:60px">
-											<img src="css/icon/github.png" alt="GitHub" width="30" >
-										</a>
-									<div style="margin-left: 10px; line-height:60px">
-										<img src="css/icon/html.png" alt="Html" height="30">
-										<img src="css/icon/css.png" alt="CSS" height="30">
-									</div>
-								</div>
-								<div>
-									<h3>狀態 : 施作中</h3>
-									<h4>語言 : Html</h4>
-									<h4>學習點 : Html、CSS初次學習實作、Github Page</h4>
-									<div style="display: flex;flex-direction: row;">
-										<div>
-											<h5>開發目的:</h5>
-											<p>建立一個自我介紹的網頁，旨在全面展示我的專業背景、過去的項目和豐富的經驗。這個網頁將包括一個精心編輯的作品集，突出展示我的技能和過去的成就。通過學習和實踐HTML及CSS語法，我將打造一個獨特而具有吸引力的網頁，以展示我的專業能力和創造力。我期待著將這個網頁作為一個展示我的優秀作品和專業素養的平台，並與他人分享我的學習和成長過程。</p>
-											<h5>開發架構:</h5>
-											<ul>
-												<li>開發環境 : Visual Studio Code</li>
-												<li>開發語言 : Html、CSS</li>
-												<li>原碼位置及架設 : GitHub</li>
-											</ul>										
-										</div>
-									</div>
-								</div>
-							</section>
-							<section id="App">
-								<div style="display: flex;flex-direction: row;">
-									<h2><li>App - "企鵝記帳去"</li></h2>
-										<a class="icon" href="https://github.com/XiangYuChiu" style="margin-left: 10px; line-height:60px">
-											<img src="css/icon/github.png" alt="GitHub" width="30" >
-										</a>
-									<div style="margin-left: 10px; line-height:60px">
-										<img src="css/icon/flutter.png" alt="flutter" height="30">
-										<img src="css/icon/firebase.png" alt="firebase" height="30">
-										<img src="css/icon/git.png" alt="git" height="30">
-									</div>
-								</div>
-								<div>
-									<h3>狀態 : 規劃中</h3>
-									<h4>語言 : Flutter</h4>
-									<h4>預計學習點 : Flutter、Google Firebase、Git版本控制</h4>
-									<div style="display: flex;flex-direction: row;">
-										<div>
-											<h5>開發目的:</h5>
-											<p>本應用程式的開發目的在於解決市面上記帳軟體功能不全的問題，並且提供一個具有完善功能的APP供使用者使用。為了實現這一目的，我們將學習和使用Flutter語法、Google Firebase和Git操作。此外，本軟體的特點包括：
-												<ol>
-													<li>提供共同帳本功能，使AA制的內容能夠更加得清楚明瞭。</li>
-													<li>將墊付和欠款的紀錄整理得清晰，方便追蹤。</li>
-													<li>將預算與實際金額的完成度對照，使資金的使用更加明確。</li>
-												</ol>
-											</p>
-											<h5>開發架構:</h5>
-											<ul>
-												<li>開發環境 : Android studio</li>
-												<li>開發語言 : Flutter</li>
-												<li>資料庫 : Google FireBase</li>
-												<li>其他 : Git版本控制 </li>
-											</ul>
-											
-										</div>
-									</div>
-								</div>
-							</section>
-						</ol>
-					</section>
-				</div>	
-			</div>
-	</section>
-	</div>
+    <section id="Side_Project" class="band">
+      <div>
+      <article id="Chatbot-Line" class="project split">
+        <header>
+          <span class="status done">階段完成</span>
+          <h2 style="margin:12px 0 0">LINE 機器人<br>「企鵝Bar」</h2>
+          <ul class="tools"><li><img src="css/icon/line.png" alt="" width="24" height="24">LINE</li><li><img src="css/icon/googlesheetpng.png" alt="" width="24" height="24">Google Sheets</li></ul>
+          <p style="margin-top:20px"><a href="https://github.com/XiangYuChiu">在 GitHub 查看</a></p>
+        </header>
+        <div>
+          <h3 style="margin-top:0">開發目的</h3>
+          <p>現代人無法脫離Line功能，既然無法脫離同時還有記帳需求，可以使用LineBot機器人使得使用者可以用傳訊息方式進行記帳，若需要觀看整體記帳內容也可以進入GoogleSheets進行觀看，同時GoogleSheets為資料儲存在個人之Google帳號，能夠有效的保障資料的儲存。</p>
+          <h3>學習點</h3>
+          <p>LineBot架設、Google sheet API、Render託管</p>
+          <h3>開發架構</h3>
+          <dl><dt>開發環境</dt><dd>Visual Studio Code</dd><dt>開發語言</dt><dd>Python</dd><dt>原始碼位置</dt><dd>GitHub</dd><dt>資料庫</dt><dd>Google Sheets</dd><dt>網址轉址</dt><dd>Render</dd><dt>訊息 API</dt><dd>LINE</dd></dl>
+          <figure style="margin-top:32px;max-width:340px">
+            <a class="sheet" style="display:block;background:#fef9ec" href="css/images/企鵝Bar.png"><img src="css/images/企鵝Bar.png" alt="企鵝Bar 功能心智圖：功能、程式碼架設、記帳功能" width="1336" height="2986" loading="lazy"></a>
+            <figcaption>企鵝Bar 功能規劃圖，點圖可看原尺寸</figcaption>
+          </figure>
+        </div>
+      </article>
+      <article id="Html_Resume" class="project split">
+        <header>
+          <span class="status">施作中</span>
+          <h2 style="margin:12px 0 0">SiangYu Resume<br>個人網站</h2>
+          <ul class="tools"><li><img src="css/icon/html.png" alt="" width="24" height="24">HTML</li><li><img src="css/icon/css.png" alt="" width="24" height="24">CSS</li></ul>
+          <p style="margin-top:20px"><a href="https://github.com/XiangYuChiu/Resume.github.io">在 GitHub 查看</a></p>
+        </header>
+        <div>
+          <h3 style="margin-top:0">開發目的</h3>
+          <p>建立一個自我介紹的網頁，旨在全面展示我的專業背景、過去的項目和豐富的經驗。這個網頁將包括一個精心編輯的作品集，突出展示我的技能和過去的成就。通過學習和實踐HTML及CSS語法，我將打造一個獨特而具有吸引力的網頁，以展示我的專業能力和創造力。我期待著將這個網頁作為一個展示我的優秀作品和專業素養的平台，並與他人分享我的學習和成長過程。</p>
+          <h3>學習點</h3>
+          <p>Html、CSS初次學習實作、Github Page</p>
+          <h3>開發架構</h3>
+          <dl><dt>開發環境</dt><dd>Visual Studio Code</dd><dt>開發語言</dt><dd>HTML、CSS</dd><dt>原始碼與架設</dt><dd>GitHub</dd></dl>
+        </div>
+      </article>
+      <article id="App" class="project split">
+        <header>
+          <span class="status">規劃中</span>
+          <h2 style="margin:12px 0 0">App<br>「企鵝記帳去」</h2>
+          <ul class="tools"><li><img src="css/icon/flutter.png" alt="" width="24" height="24">Flutter</li><li><img src="css/icon/firebase.png" alt="" width="24" height="24">Firebase</li><li><img src="css/icon/git.png" alt="" width="24" height="24">Git</li></ul>
+          <p style="margin-top:20px"><a href="https://github.com/XiangYuChiu">在 GitHub 查看</a></p>
+        </header>
+        <div>
+          <h3 style="margin-top:0">開發目的</h3>
+          <p>本應用程式的開發目的在於解決市面上記帳軟體功能不全的問題，並且提供一個具有完善功能的APP供使用者使用。為了實現這一目的，我們將學習和使用Flutter語法、Google Firebase和Git操作。此外，本軟體的特點包括：</p>
+          <ol class="list" style="margin-top:12px">
+            <li>提供共同帳本功能，使AA制的內容能夠更加得清楚明瞭。</li>
+            <li>將墊付和欠款的紀錄整理得清晰，方便追蹤。</li>
+            <li>將預算與實際金額的完成度對照，使資金的使用更加明確。</li>
+          </ol>
+          <h3>預計學習點</h3>
+          <p>Flutter、Google Firebase、Git版本控制</p>
+          <h3>開發架構</h3>
+          <dl><dt>開發環境</dt><dd>Android Studio</dd><dt>開發語言</dt><dd>Flutter</dd><dt>資料庫</dt><dd>Google Firebase</dd><dt>其他</dt><dd>Git版本控制</dd></dl>
+        </div>
+      </article>
+      </div>
+    </section>
+  </main>
 
-	
-	<!-- Footer -->
-	<footer id="footer" class="wrapper style1-alt">
-		<div class="inner">
-			<ul class="menu">
-				<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="index.html">SiangYu Chiu Resume</a></li>
-			</ul>
-		</div>
-	</footer>
-
-	<!-- Scripts -->
-	<script src="static/assets/js/jquery.min.js"></script>
-	<script src="static/assets/js/jquery.scrollex.min.js"></script>
-	<script src="static/assets/js/jquery.scrolly.min.js"></script>
-	<script src="static/assets/js/skel.min.js"></script>
-	<script src="static/assets/js/util.js"></script>
-	<!--[if lte IE 8]><script src="static/assets/js/ie/respond.min.js"></script><![endif]-->
-	<script src="static/assets/js/main.js"></script>
-
+  <footer>
+    <span>© 邱祥育 SiangYu Chiu</span>
+    <a href="https://github.com/XiangYuChiu">GitHub</a>
+  </footer>
 </body>
-
 </html>
