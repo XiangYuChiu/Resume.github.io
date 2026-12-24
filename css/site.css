@@ -122,6 +122,12 @@ footer a { padding-block: var(--space-xs); }
 .rows .org .en { font-weight: 400; }
 .rows .job { font: 700 var(--text-title)/1.45 var(--font-body); }
 .rows :is(h2, h3) + p { margin-top: var(--space-sm); }
+.rows .job + h3, .rows .job ~ h3 { margin-top: var(--space-lg); font-size: var(--text-md); }
+.rows .job + h3 { margin-top: var(--space-md); }
+.rows .job ~ h3 + p { margin-top: var(--space-2xs); }
+.did { max-width: 40em; margin-top: var(--space-2xs); padding-left: 1.2em; }
+.did li { padding-block: 2px; text-wrap: pretty; }
+.did li::marker { color: var(--gold); }
 .schools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--col); }
 .schools article { display: flex; flex-direction: column; gap: var(--space-md); }
 .schools .en { margin-top: var(--space-xs); }
