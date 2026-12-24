@@ -129,7 +129,6 @@ footer a { padding-block: var(--space-xs); }
 .schools .org img { width: 64px; height: 64px; padding: var(--space-xs); object-fit: contain; background: var(--sheet); }
 
 /* 照片 */
-.team img, .gallery img, .ability > img, #About__me img { filter: grayscale(1) contrast(1.06); }
 .team { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3xl) var(--col); }
 .team img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: var(--space-lg); }
 .team .meta { margin-block: var(--space-xs) var(--space-md); }
