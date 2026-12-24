@@ -155,6 +155,8 @@ dd { margin: 0; }
 .feature h3 { margin: 14px 0 10px; font-size: 28px; }
 .feature + .meta { margin-top: 16px; }
 .banner { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 100%; border-radius: 2px; margin-bottom: 36px; }
+/* 產品圖片調暗並加金色細框，融入黑金底色 */
+img[src*="/pm-"] { border: 1px solid #a5823f; filter: brightness(.76) saturate(.8) sepia(.1); }
 .points > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 .pm-head { align-items: center; }
 .flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px; }
