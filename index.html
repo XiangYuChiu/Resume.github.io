@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#090807">
+  <meta name="theme-color" content="#0b0906">
   <title>邱祥育 SiangYu Chiu｜個人履歷</title>
   <meta name="description" content="邱祥育的個人履歷：C# 與 Python、影像處理、OPCUA 與工控資訊安全，國立台北科技大學自動化科技研究所碩士。">
   <meta property="og:title" content="邱祥育 SiangYu Chiu｜個人履歷">
@@ -13,8 +13,8 @@
   <meta property="og:image" content="https://xiangyuchiu.github.io/Resume.github.io/css/images/web/share.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap">
-  <link rel="stylesheet" href="css/site.css?v=20261224b">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@900&display=swap">
+  <link rel="stylesheet" href="css/site.css?v=20261224c">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -35,26 +35,37 @@
         <h1>邱祥育 <span lang="en">SiangYu Chiu</span></h1>
         <p>具備C#和Python程式語言能力，影像處理和OPCUA技術。並在閒暇之餘，積極自學HTML和iOS應用程式開發，並分別各規劃Side Project實作中。</p>
         <div class="actions">
-          <a href="Intro.html">關於我</a>
+          <a class="btn" href="Intro.html">關於我</a>
           <a href="PenguinMoney.html">PenguinMoney 專案</a>
           <a href="Mater_Thesis.html">碩士研究</a>
         </div>
       </div>
-      <img src="css/images/web/hero.webp" alt="邱祥育站在山稜步道旁，背景是藍天與群山" width="1800" height="1350">
+      <figure class="map">
+        <picture>
+          <source media="(max-width: 860px)" srcset="css/images/web/logistic-map-tall.webp" width="840" height="1260">
+          <img src="css/images/web/logistic-map.webp" alt="單峰映射分岔圖：一條線逐次分岔，最後進入混沌" width="2400" height="1200" fetchpriority="high">
+        </picture>
+        <figcaption>單峰映射分岔圖，碩士論文以它產生加密金鑰</figcaption>
+      </figure>
     </section>
 
     <section id="intro_Code_Skill_ability" class="band">
+      <div class="ability">
+      <img src="css/images/web/hero.webp" alt="邱祥育站在山稜步道旁，背景是藍天與群山" width="1800" height="1350" loading="lazy">
+      <div>
       <h2>程式能力 <span class="en" lang="en">Code ability</span></h2>
       <ul class="skills">
-        <li style="--v:25"><b>25%</b> Python</li>
-        <li style="--v:25"><b>25%</b> C# 影像處理</li>
-        <li style="--v:20"><b>20%</b> 控制器 MCU &amp; PLC</li>
-        <li style="--v:15" class="learning"><b>15%</b> HTML（學習中）</li>
-        <li style="--v:15" class="learning"><b>15%</b> Flutter（學習中）</li>
+        <li><b>25%</b> Python</li>
+        <li><b>25%</b> C# 影像處理</li>
+        <li><b>20%</b> 控制器 MCU &amp; PLC</li>
+        <li class="learning"><b>15%</b> HTML（學習中）</li>
+        <li class="learning"><b>15%</b> Flutter（學習中）</li>
       </ul>
+      </div>
+      </div>
     </section>
 
-    <section id="intro_Work_Experience" class="band pale">
+    <section id="intro_Work_Experience" class="band">
       <h2>工作經歷 <span class="en" lang="en">Work experience</span></h2>
       <div class="rows">
         <article>
@@ -79,29 +90,29 @@
           </div>
         </article>
       </div>
-      <p class="more"><a href="Work_Experience.html">看完整工作經驗</a></p>
+      <p class="more"><a class="btn" href="Work_Experience.html">看完整工作經驗</a></p>
     </section>
 
-    <section id="intro_Eduication" class="band">
+    <section id="intro_Eduication" class="band pale">
       <h2>學歷 <span class="en" lang="en">Education</span></h2>
-      <div class="rows">
+      <div class="schools">
         <article>
           <div class="org"><img src="css/icon/NTUT.png" alt="" width="52" height="52">2021 – 2023</div>
-          <div><h3>國立台北科技大學 自動化科技研究所 碩士</h3><span class="en" lang="en">National Taipei University of Technology</span></div>
+          <div><h3>國立台北科技大學<br>自動化科技研究所 碩士</h3><span class="en" lang="en">National Taipei University of Technology</span></div>
         </article>
         <article>
           <div class="org"><img src="css/icon/fcu.png" alt="" width="52" height="52">2017 – 2021</div>
-          <div><h3>逢甲大學 自動控制工程學系 學士</h3><span class="en" lang="en">Feng Chia University</span></div>
+          <div><h3>逢甲大學<br>自動控制工程學系 學士</h3><span class="en" lang="en">Feng Chia University</span></div>
         </article>
         <article>
           <div class="org">2013 – 2017</div>
-          <div><h3>彰化縣立成功高中 普通科</h3></div>
+          <div><h3>彰化縣立成功高中<br>普通科</h3></div>
         </article>
       </div>
-      <p class="more"><a href="Intro.html#Eduication">看求學經歷</a></p>
+      <p class="more"><a class="btn" href="Intro.html#Eduication">看求學經歷</a></p>
     </section>
 
-    <section id="intro_Team_Work_Experience" class="band pale">
+    <section id="intro_Team_Work_Experience" class="band">
       <h2>團隊合作經驗 <span class="en" lang="en">Teamwork experience</span></h2>
       <div class="team">
         <article>
@@ -139,11 +150,11 @@
       </div>
     </section>
 
-    <section id="intro_Mater_Thesis" class="band blue">
+    <section id="intro_Mater_Thesis" class="band gold">
       <h2>碩士論文 <span class="en" lang="en">Master’s thesis</span></h2>
-      <div>
-        <h3>基於混沌密碼學為基礎的高級加密標準系統用於工業物聯網之開放平台統一通訊架構閘道器</h3>
-        <p class="lead" style="margin-top:14px">提出了一種新穎的基於混沌的高級加密標準技術，可以用於圖像和數據保護，並且可應用於工業物聯網（IOT）中的開放平台通信統一架構(OPCUA)閘道器使得在工廠資料能夠有效加密保護。</p>
+      <div class="thesis">
+        <h3 class="phrase">基於混沌密碼學為基礎的<wbr>高級加密標準系統<wbr>用於工業物聯網之<wbr>開放平台統一通訊架構閘道器</h3>
+        <p class="lead">提出了一種新穎的基於混沌的高級加密標準技術，可以用於圖像和數據保護，並且可應用於工業物聯網（IOT）中的開放平台通信統一架構(OPCUA)閘道器使得在工廠資料能夠有效加密保護。</p>
       </div>
       <div class="points">
         <div><h3>混沌式加密傳輸整合</h3><p>我們將開發的工業協議轉換閘道器創新使用混沌加密演算法，具有保密性強，隨機性好，密鑰量大，更換密鑰方便功能，此外，在抗干擾性、資料截獲率、信號隱蔽等方面同樣具有潛在的優勢，對於工廠機密資料的傳輸與身份驗證提供安全的保護。</p></div>
@@ -151,22 +162,24 @@
         <div><h3>適用工廠等大量資料環境</h3><p>透過使用者利用UI來設定OPCUA節點中哪些節點需要被上傳，讓資料傳遞更加地有效率。</p></div>
         <div><h3>內部監測用網頁</h3><p>為了符合IEC62443 2-4 SP10.01BR等規定，因此新增加設內部測試用網頁用來測試資料傳輸以及加解密等相關資料傳遞是否成功。</p></div>
       </div>
-      <p class="more"><a href="Mater_Thesis.html">看論文與計畫內容</a></p>
+      <p class="more"><a class="btn" href="Mater_Thesis.html">看論文與計畫內容</a></p>
     </section>
 
     <section id="intro_Side_Project" class="band">
       <h2>個人專案 <span class="en" lang="en">Side projects</span></h2>
       <article class="feature">
         <div>
-          <span class="status done">已上線，持續更新</span>
           <h3>PenguinMoney 記帳助理</h3>
+          <p class="status done">已上線，持續更新</p>
           <p>在 LINE 輸入「早餐 120」就完成記帳。整合 LINE 機器人、網頁圖表與 iPhone 捷徑，隨時看得到今天還能花多少。</p>
           <ul class="tools"><li><img src="css/icon/line.png" alt="" width="24" height="24">LINE Bot、LIFF</li><li><img src="css/icon/firebase.png" alt="" width="24" height="24">Firestore</li><li><img src="css/icon/html.png" alt="" width="24" height="24">HTML、JavaScript</li><li>Google Apps Script</li><li>iPhone 捷徑</li></ul>
-          <p class="more"><a href="PenguinMoney.html">看專案介紹</a></p>
+          <p class="more"><a class="btn" href="PenguinMoney.html">看專案介紹</a></p>
         </div>
+        <div>
         <div class="phones"><figure><img src="css/images/web/pm-top.webp" alt="LIFF 支出明細：本月總支出與每日平均" width="640" height="1385" loading="lazy"><figcaption>支出明細</figcaption></figure><figure><img src="css/images/web/pm-trend.webp" alt="LIFF 支出走勢：本月累計、月底預估與上月同期比較" width="640" height="1385" loading="lazy"><figcaption>支出走勢與月底預估</figcaption></figure><figure><img src="css/images/web/pm-budget.webp" alt="LIFF 預算調整：總預算與各分類預算" width="640" height="1385" loading="lazy"><figcaption>預算調整</figcaption></figure></div>
+        <p class="meta after">畫面為示範資料</p>
+        </div>
       </article>
-      <p class="meta" style="margin-bottom:40px">畫面為示範資料</p>
       <div class="rows">
         <article><div><span class="status done">階段完成</span></div><div><h3><a href="Side_Project.html#Chatbot-Line">LINE 機器人「企鵝Bar」</a></h3><p>用傳訊息的方式記帳，資料存在自己的 Google Sheets。</p></div></article>
         <article><div><span class="status">施作中</span></div><div><h3><a href="Side_Project.html#Html_Resume">SiangYu Resume 個人網站</a></h3><p>以 HTML、CSS 製作並架設在 GitHub Pages 的自我介紹網頁。</p></div></article>

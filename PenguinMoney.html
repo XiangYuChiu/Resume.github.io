@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#090807">
+  <meta name="theme-color" content="#0b0906">
   <title>PenguinMoney 記帳助理｜邱祥育</title>
   <meta name="description" content="以 LINE 機器人、LIFF 網頁與 iPhone 捷徑打造的記帳助理，後端使用 Google Apps Script 與 Firestore。">
   <meta property="og:title" content="PenguinMoney 記帳助理｜邱祥育">
@@ -13,8 +13,8 @@
   <meta property="og:image" content="https://xiangyuchiu.github.io/Resume.github.io/css/images/web/share.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap">
-  <link rel="stylesheet" href="css/site.css?v=20261224b">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@900&display=swap">
+  <link rel="stylesheet" href="css/site.css?v=20261224c">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -30,11 +30,11 @@
   </header>
 
   <main id="main">
-    <section class="band blue">
+    <section class="band head">
       <div class="split wide-side pm-head">
         <div>
           <h1>PenguinMoney 記帳助理</h1>
-          <p class="lead" style="margin-top:20px">在 LINE 傳一句「早餐 120」就完成記帳，並馬上知道今天還能花多少。</p>
+          <p class="lead">在 LINE 傳一句「早餐 120」就完成記帳，並馬上知道今天還能花多少。</p>
           <p>已上線並持續更新，目前版本 v2.30.3。後端約 1.6 萬行 Google Apps Script。</p>
         </div>
         <img src="css/images/web/pm-banner.webp" alt="PenguinMoney 主視覺：拿著手機記帳的企鵝" width="1500" height="1000">
@@ -44,7 +44,7 @@
     <section class="band">
       <h2>實際畫面</h2>
       <div><div class="phones"><figure><img src="css/images/web/pm-top.webp" alt="LIFF 支出明細：本月總支出與每日平均" width="640" height="1385" loading="lazy"><figcaption>支出明細</figcaption></figure><figure><img src="css/images/web/pm-trend.webp" alt="LIFF 支出走勢：本月累計、月底預估與上月同期比較" width="640" height="1385" loading="lazy"><figcaption>支出走勢與月底預估</figcaption></figure><figure><img src="css/images/web/pm-budget.webp" alt="LIFF 預算調整：總預算與各分類預算" width="640" height="1385" loading="lazy"><figcaption>預算調整</figcaption></figure></div></div>
-      <p class="meta" style="margin-top:20px">畫面為示範資料</p>
+      <p class="meta after">畫面為示範資料</p>
     </section>
 
     <section class="band pale">
@@ -71,17 +71,17 @@
       </div>
     </section>
 
-    <section class="band blue">
+    <section class="band gold">
       <h2>技術重點</h2>
-      <div class="points" style="margin-top:0">
+      <div class="points">
         <div><h3>一次寫入，紀錄與統計保持一致</h3><p>每筆支出與當日、當月統計放在同一次 Firestore commit，用 increment 累加；需要的資料同時平行讀取，縮短回覆時間。</p></div>
         <div><h3>避免重複記帳</h3><p>確認卡使用固定的紀錄 ID，重複按下確認也只會存一筆。</p></div>
         <div><h3>身分驗證</h3><p>捷徑以 5 分鐘有效的一次性配對碼綁定，資料庫只保存 token 的 SHA-256 雜湊值。網頁由後端驗證 LINE ID Token，不採用前端傳來的使用者 ID。</p></div>
         <div><h3>先顯示，再更新</h3><p>網頁先顯示上次讀取的月份資料，同時向後端取得最新內容，減少等待。</p></div>
         <div><h3>使用者可以刪除自己的資料</h3><p>輸入指令並再次確認後，會清除該使用者的記帳、預算、設定與相關紀錄。</p></div>
       </div>
-      <p class="more"><a href="Side_Project.html">看其他專案</a></p>
-      <p style="margin-top:20px"><a href="https://github.com/XiangYuChiu/PenguinMoney-LiffWeb">在 GitHub 查看網頁前端原始碼</a></p>
+      <p class="more"><a class="btn" href="Side_Project.html">看其他專案</a></p>
+      <p class="after"><a href="https://github.com/XiangYuChiu/PenguinMoney-LiffWeb">在 GitHub 查看網頁前端原始碼</a></p>
     </section>
   </main>
 

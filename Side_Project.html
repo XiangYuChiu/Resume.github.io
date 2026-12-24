@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#090807">
+  <meta name="theme-color" content="#0b0906">
   <title>個人專案｜邱祥育</title>
   <meta name="description" content="LINE 記帳助理 PenguinMoney、機器人「企鵝Bar」、個人網站與 App「企鵝記帳去」。">
   <meta property="og:title" content="個人專案｜邱祥育">
@@ -13,8 +13,8 @@
   <meta property="og:image" content="https://xiangyuchiu.github.io/Resume.github.io/css/images/web/share.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap">
-  <link rel="stylesheet" href="css/site.css?v=20261224b">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@900&display=swap">
+  <link rel="stylesheet" href="css/site.css?v=20261224c">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -30,7 +30,7 @@
   </header>
 
   <main id="main">
-    <section class="band blue head"><h1>個人專案 <span class="en" lang="en">Side projects</span></h1></section>
+    <section class="band head"><h1>個人專案 <span class="en" lang="en">Side projects</span></h1></section>
 
     <section id="Side_Project" class="band">
       <div>
@@ -38,48 +38,48 @@
         <img class="banner" src="css/images/web/pm-banner.webp" alt="PenguinMoney 主視覺：拿著手機記帳的企鵝" width="1500" height="1000">
         <div class="split">
           <header>
-            <span class="status done">已上線，持續更新</span>
-            <h2 style="margin:12px 0 0">PenguinMoney<br>記帳助理</h2>
+            <h2>PenguinMoney<br>記帳助理</h2>
+            <p class="status done">已上線，持續更新</p>
             <ul class="tools"><li><img src="css/icon/line.png" alt="" width="24" height="24">LINE Bot、LIFF</li><li><img src="css/icon/firebase.png" alt="" width="24" height="24">Firestore</li><li><img src="css/icon/html.png" alt="" width="24" height="24">HTML、JavaScript</li><li>Google Apps Script</li><li>iPhone 捷徑</li></ul>
           </header>
           <div>
-            <h3 style="margin-top:0">開發目的</h3>
+            <h3>開發目的</h3>
             <p>記帳最難的是持續。PenguinMoney 把記帳放進每天都在用的 LINE：傳一句話就記好，並直接告訴你今天還能花多少。</p>
             <h3>主要功能</h3>
             <p>一句話記帳、預算管理、支出走勢圖、iPhone 捷徑記帳、旅行記帳與生日提醒。</p>
-            <p class="more"><a href="PenguinMoney.html">看功能、架構與技術重點</a></p>
+            <p class="more"><a class="btn" href="PenguinMoney.html">看功能、架構與技術重點</a></p>
           </div>
         </div>
       </article>
       <article id="Chatbot-Line" class="project split">
         <header>
-          <span class="status done">階段完成</span>
-          <h2 style="margin:12px 0 0">LINE 機器人<br>「企鵝Bar」</h2>
+          <h2>LINE 機器人<span class="hang">「企鵝Bar」</span></h2>
+            <p class="status done">階段完成</p>
           <ul class="tools"><li><img src="css/icon/line.png" alt="" width="24" height="24">LINE</li><li><img src="css/icon/googlesheetpng.png" alt="" width="24" height="24">Google Sheets</li></ul>
-          <p style="margin-top:20px"><a href="https://github.com/XiangYuChiu">在 GitHub 查看</a></p>
+          <p><a href="https://github.com/XiangYuChiu">在 GitHub 查看</a></p>
         </header>
         <div>
-          <h3 style="margin-top:0">開發目的</h3>
+          <h3>開發目的</h3>
           <p>現代人無法脫離Line功能，既然無法脫離同時還有記帳需求，可以使用LineBot機器人使得使用者可以用傳訊息方式進行記帳，若需要觀看整體記帳內容也可以進入GoogleSheets進行觀看，同時GoogleSheets為資料儲存在個人之Google帳號，能夠有效的保障資料的儲存。</p>
           <h3>學習點</h3>
           <p>LineBot架設、Google sheet API、Render託管</p>
           <h3>開發架構</h3>
           <dl><dt>開發環境</dt><dd>Visual Studio Code</dd><dt>開發語言</dt><dd>Python</dd><dt>原始碼位置</dt><dd>GitHub</dd><dt>資料庫</dt><dd>Google Sheets</dd><dt>網址轉址</dt><dd>Render</dd><dt>訊息 API</dt><dd>LINE</dd></dl>
-          <figure style="margin-top:32px;max-width:340px">
-            <a class="sheet" style="display:block;background:#fef9ec" href="css/images/企鵝Bar.png"><img src="css/images/企鵝Bar.png" alt="企鵝Bar 功能心智圖：功能、程式碼架設、記帳功能" width="1336" height="2986" loading="lazy"></a>
+          <figure class="mindmap">
+            <a class="sheet cream" href="css/images/企鵝Bar.png"><img src="css/images/企鵝Bar.png" alt="企鵝Bar 功能心智圖：功能、程式碼架設、記帳功能" width="1336" height="2986" loading="lazy"></a>
             <figcaption>企鵝Bar 功能規劃圖，點圖可看原尺寸</figcaption>
           </figure>
         </div>
       </article>
       <article id="Html_Resume" class="project split">
         <header>
-          <span class="status">施作中</span>
-          <h2 style="margin:12px 0 0">SiangYu Resume<br>個人網站</h2>
+          <h2>SiangYu Resume<br>個人網站</h2>
+            <p class="status">施作中</p>
           <ul class="tools"><li><img src="css/icon/html.png" alt="" width="24" height="24">HTML</li><li><img src="css/icon/css.png" alt="" width="24" height="24">CSS</li></ul>
-          <p style="margin-top:20px"><a href="https://github.com/XiangYuChiu/Resume.github.io">在 GitHub 查看</a></p>
+          <p><a href="https://github.com/XiangYuChiu/Resume.github.io">在 GitHub 查看</a></p>
         </header>
         <div>
-          <h3 style="margin-top:0">開發目的</h3>
+          <h3>開發目的</h3>
           <p>建立一個自我介紹的網頁，旨在全面展示我的專業背景、過去的項目和豐富的經驗。這個網頁將包括一個精心編輯的作品集，突出展示我的技能和過去的成就。通過學習和實踐HTML及CSS語法，我將打造一個獨特而具有吸引力的網頁，以展示我的專業能力和創造力。我期待著將這個網頁作為一個展示我的優秀作品和專業素養的平台，並與他人分享我的學習和成長過程。</p>
           <h3>學習點</h3>
           <p>Html、CSS初次學習實作、Github Page</p>
@@ -89,15 +89,15 @@
       </article>
       <article id="App" class="project split">
         <header>
-          <span class="status">規劃中</span>
-          <h2 style="margin:12px 0 0">App<br>「企鵝記帳去」</h2>
+          <h2>App<span class="hang">「企鵝記帳去」</span></h2>
+            <p class="status">規劃中</p>
           <ul class="tools"><li><img src="css/icon/flutter.png" alt="" width="24" height="24">Flutter</li><li><img src="css/icon/firebase.png" alt="" width="24" height="24">Firebase</li><li><img src="css/icon/git.png" alt="" width="24" height="24">Git</li></ul>
-          <p style="margin-top:20px"><a href="https://github.com/XiangYuChiu">在 GitHub 查看</a></p>
+          <p><a href="https://github.com/XiangYuChiu">在 GitHub 查看</a></p>
         </header>
         <div>
-          <h3 style="margin-top:0">開發目的</h3>
+          <h3>開發目的</h3>
           <p>本應用程式的開發目的在於解決市面上記帳軟體功能不全的問題，並且提供一個具有完善功能的APP供使用者使用。為了實現這一目的，我們將學習和使用Flutter語法、Google Firebase和Git操作。此外，本軟體的特點包括：</p>
-          <ol class="list" style="margin-top:12px">
+          <ol class="list">
             <li>提供共同帳本功能，使AA制的內容能夠更加得清楚明瞭。</li>
             <li>將墊付和欠款的紀錄整理得清晰，方便追蹤。</li>
             <li>將預算與實際金額的完成度對照，使資金的使用更加明確。</li>
