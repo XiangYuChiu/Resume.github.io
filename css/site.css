@@ -106,14 +106,8 @@ footer a { padding-block: var(--space-xs); }
 .hero p { margin-top: var(--space-md); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-lg); margin-top: var(--space-lg); }
 
-/* 程式能力 */
-.ability { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; }
-.ability > img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 37% 50%; }
-.ability h2 { margin-bottom: var(--space-xl); }
-.skills { padding: 0; list-style: none; }
-.skills li { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-md); padding-block: var(--space-md); border-top: 1px solid var(--rule); font-size: var(--text-title); line-height: 1.4; }
-.skills b { order: 2; color: var(--gold); font: 900 clamp(26px, 2.6vw, 38px)/1 var(--font-display); font-variant-numeric: tabular-nums lining-nums; }
-.skills .learning, .skills .learning b { color: var(--soft); }
+/* 首頁個人照 */
+.portrait img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: 50% 52%; }
 
 /* 經歷與學歷 */
 .rows > * { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-xs) var(--col); padding-block: var(--space-xl); border-top: 1px solid var(--rule); }
@@ -220,14 +214,14 @@ img[src*="/pm-"] { border: 1px solid var(--gold-frame); filter: brightness(.76) 
   .map { position: static; order: 2; margin: var(--space-lg) calc(var(--edge) * -1) 0; }
   .map img { height: auto; animation-name: descend; }
   .map figcaption { position: static; margin: var(--space-sm) var(--edge) 0; }
-  .ability, .rows > *, .schools, .team, .team article:first-child, .points, .split, .split.wide-side, .diagrams, .feature, .flow { grid-template-columns: minmax(0, 1fr); }
+  .rows > *, .schools, .team, .team article:first-child, .points, .split, .split.wide-side, .diagrams, .feature, .flow { grid-template-columns: minmax(0, 1fr); }
   .team { gap: var(--space-2xl); }
   .team article:first-child { gap: var(--space-lg); }
   .schools { gap: 0; }
   .schools article { padding-block: var(--space-lg); border-top: 1px solid var(--rule); gap: var(--space-xs); }
   .schools .org { flex-direction: row; justify-content: space-between; align-items: center; min-height: 64px; }
   .schools .org img { order: 2; }
-  .ability > img { aspect-ratio: 1; object-position: 30% 60%; }
+  .portrait img { aspect-ratio: 1; object-position: 30% 60%; }
   .project .banner { aspect-ratio: 3 / 2; }
   .phones { grid-template-columns: repeat(3, 62vw); gap: var(--space-md); overflow-x: auto; margin-right: calc(var(--edge) * -1); padding-right: var(--edge); scroll-snap-type: x proximity; }
   .phones figure { scroll-snap-align: start; }
